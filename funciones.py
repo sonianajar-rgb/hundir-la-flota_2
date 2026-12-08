@@ -1,5 +1,6 @@
 import random
-
+from variables import *
+from clases import *
 
 def colocar_barcos(tablero):
     """
