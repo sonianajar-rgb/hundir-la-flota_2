@@ -1,3 +1,4 @@
+from variables import *
 class Tablero:
 
     def __init__(self):
