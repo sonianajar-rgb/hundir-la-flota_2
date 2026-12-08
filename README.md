@@ -1,12 +1,6 @@
 # hundir-la-flota_2
 Team Challenges_Sprint 03
-
-
 ![Mi imagen](portada.png)
-
-
-
-
 🛠️ Requisitos
 
 Python 3
